@@ -1,0 +1,14 @@
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\bin\Debug\net9.0\MostSequence.exe
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\bin\Debug\net9.0\MostSequence.deps.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\bin\Debug\net9.0\MostSequence.runtimeconfig.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\bin\Debug\net9.0\MostSequence.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\bin\Debug\net9.0\MostSequence.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\obj\Debug\net9.0\MostSequence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\obj\Debug\net9.0\MostSequence.AssemblyInfoInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\obj\Debug\net9.0\MostSequence.AssemblyInfo.cs
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\obj\Debug\net9.0\MostSequence.csproj.CoreCompileInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\obj\Debug\net9.0\MostSequence.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\obj\Debug\net9.0\refint\MostSequence.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\obj\Debug\net9.0\MostSequence.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\obj\Debug\net9.0\MostSequence.genruntimeconfig.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\MostSequence\obj\Debug\net9.0\ref\MostSequence.dll

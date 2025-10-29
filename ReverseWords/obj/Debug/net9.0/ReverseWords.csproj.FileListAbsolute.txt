@@ -1,0 +1,14 @@
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\bin\Debug\net9.0\ReverseWords.exe
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\bin\Debug\net9.0\ReverseWords.deps.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\bin\Debug\net9.0\ReverseWords.runtimeconfig.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\bin\Debug\net9.0\ReverseWords.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\bin\Debug\net9.0\ReverseWords.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\obj\Debug\net9.0\ReverseWords.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\obj\Debug\net9.0\ReverseWords.AssemblyInfoInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\obj\Debug\net9.0\ReverseWords.AssemblyInfo.cs
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\obj\Debug\net9.0\ReverseWords.csproj.CoreCompileInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\obj\Debug\net9.0\ReverseWords.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\obj\Debug\net9.0\refint\ReverseWords.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\obj\Debug\net9.0\ReverseWords.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\obj\Debug\net9.0\ReverseWords.genruntimeconfig.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\ReverseWords\obj\Debug\net9.0\ref\ReverseWords.dll

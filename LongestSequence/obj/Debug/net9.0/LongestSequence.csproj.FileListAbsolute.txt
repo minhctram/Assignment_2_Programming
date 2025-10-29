@@ -1,0 +1,14 @@
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\bin\Debug\net9.0\LongestSequence.exe
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\bin\Debug\net9.0\LongestSequence.deps.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\bin\Debug\net9.0\LongestSequence.runtimeconfig.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\bin\Debug\net9.0\LongestSequence.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\bin\Debug\net9.0\LongestSequence.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\obj\Debug\net9.0\LongestSequence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\obj\Debug\net9.0\LongestSequence.AssemblyInfoInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\obj\Debug\net9.0\LongestSequence.AssemblyInfo.cs
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\obj\Debug\net9.0\LongestSequence.csproj.CoreCompileInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\obj\Debug\net9.0\LongestSequence.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\obj\Debug\net9.0\refint\LongestSequence.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\obj\Debug\net9.0\LongestSequence.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\obj\Debug\net9.0\LongestSequence.genruntimeconfig.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\LongestSequence\obj\Debug\net9.0\ref\LongestSequence.dll

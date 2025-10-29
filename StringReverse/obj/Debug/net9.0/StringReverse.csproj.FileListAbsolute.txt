@@ -1,0 +1,14 @@
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\obj\Debug\net9.0\StringReverse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\obj\Debug\net9.0\StringReverse.AssemblyInfoInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\obj\Debug\net9.0\StringReverse.AssemblyInfo.cs
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\obj\Debug\net9.0\StringReverse.csproj.CoreCompileInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\bin\Debug\net9.0\StringReverse.exe
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\bin\Debug\net9.0\StringReverse.deps.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\bin\Debug\net9.0\StringReverse.runtimeconfig.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\bin\Debug\net9.0\StringReverse.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\bin\Debug\net9.0\StringReverse.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\obj\Debug\net9.0\StringReverse.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\obj\Debug\net9.0\refint\StringReverse.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\obj\Debug\net9.0\StringReverse.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\obj\Debug\net9.0\StringReverse.genruntimeconfig.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\StringReverse\obj\Debug\net9.0\ref\StringReverse.dll

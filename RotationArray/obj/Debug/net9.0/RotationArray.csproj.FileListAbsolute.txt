@@ -1,0 +1,14 @@
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\bin\Debug\net9.0\RotationArray.exe
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\bin\Debug\net9.0\RotationArray.deps.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\bin\Debug\net9.0\RotationArray.runtimeconfig.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\bin\Debug\net9.0\RotationArray.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\bin\Debug\net9.0\RotationArray.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\obj\Debug\net9.0\RotationArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\obj\Debug\net9.0\RotationArray.AssemblyInfoInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\obj\Debug\net9.0\RotationArray.AssemblyInfo.cs
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\obj\Debug\net9.0\RotationArray.csproj.CoreCompileInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\obj\Debug\net9.0\RotationArray.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\obj\Debug\net9.0\refint\RotationArray.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\obj\Debug\net9.0\RotationArray.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\obj\Debug\net9.0\RotationArray.genruntimeconfig.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\RotationArray\obj\Debug\net9.0\ref\RotationArray.dll

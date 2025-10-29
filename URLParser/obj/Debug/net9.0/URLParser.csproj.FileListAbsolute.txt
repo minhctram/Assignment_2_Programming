@@ -1,0 +1,14 @@
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\bin\Debug\net9.0\URLParser.exe
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\bin\Debug\net9.0\URLParser.deps.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\bin\Debug\net9.0\URLParser.runtimeconfig.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\bin\Debug\net9.0\URLParser.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\bin\Debug\net9.0\URLParser.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\obj\Debug\net9.0\URLParser.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\obj\Debug\net9.0\URLParser.AssemblyInfoInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\obj\Debug\net9.0\URLParser.AssemblyInfo.cs
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\obj\Debug\net9.0\URLParser.csproj.CoreCompileInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\obj\Debug\net9.0\URLParser.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\obj\Debug\net9.0\refint\URLParser.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\obj\Debug\net9.0\URLParser.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\obj\Debug\net9.0\URLParser.genruntimeconfig.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\URLParser\obj\Debug\net9.0\ref\URLParser.dll

@@ -1,0 +1,14 @@
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\bin\Debug\net9.0\CopyingArray.exe
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\bin\Debug\net9.0\CopyingArray.deps.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\bin\Debug\net9.0\CopyingArray.runtimeconfig.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\bin\Debug\net9.0\CopyingArray.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\bin\Debug\net9.0\CopyingArray.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\obj\Debug\net9.0\CopyingArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\obj\Debug\net9.0\CopyingArray.AssemblyInfoInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\obj\Debug\net9.0\CopyingArray.AssemblyInfo.cs
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\obj\Debug\net9.0\CopyingArray.csproj.CoreCompileInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\obj\Debug\net9.0\CopyingArray.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\obj\Debug\net9.0\refint\CopyingArray.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\obj\Debug\net9.0\CopyingArray.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\obj\Debug\net9.0\CopyingArray.genruntimeconfig.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\CopyingArray\obj\Debug\net9.0\ref\CopyingArray.dll

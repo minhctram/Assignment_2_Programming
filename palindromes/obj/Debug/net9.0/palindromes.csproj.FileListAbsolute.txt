@@ -1,0 +1,14 @@
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\bin\Debug\net9.0\palindromes.exe
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\bin\Debug\net9.0\palindromes.deps.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\bin\Debug\net9.0\palindromes.runtimeconfig.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\bin\Debug\net9.0\palindromes.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\bin\Debug\net9.0\palindromes.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\obj\Debug\net9.0\palindromes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\obj\Debug\net9.0\palindromes.AssemblyInfoInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\obj\Debug\net9.0\palindromes.AssemblyInfo.cs
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\obj\Debug\net9.0\palindromes.csproj.CoreCompileInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\obj\Debug\net9.0\palindromes.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\obj\Debug\net9.0\refint\palindromes.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\obj\Debug\net9.0\palindromes.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\obj\Debug\net9.0\palindromes.genruntimeconfig.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\palindromes\obj\Debug\net9.0\ref\palindromes.dll

@@ -1,0 +1,14 @@
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\obj\Debug\net9.0\PrimeNumbers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\obj\Debug\net9.0\PrimeNumbers.AssemblyInfoInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\obj\Debug\net9.0\PrimeNumbers.AssemblyInfo.cs
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\obj\Debug\net9.0\PrimeNumbers.csproj.CoreCompileInputs.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\bin\Debug\net9.0\PrimeNumbers.exe
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\bin\Debug\net9.0\PrimeNumbers.deps.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\bin\Debug\net9.0\PrimeNumbers.runtimeconfig.json
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\bin\Debug\net9.0\PrimeNumbers.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\bin\Debug\net9.0\PrimeNumbers.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\obj\Debug\net9.0\PrimeNumbers.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\obj\Debug\net9.0\refint\PrimeNumbers.dll
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\obj\Debug\net9.0\PrimeNumbers.pdb
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\obj\Debug\net9.0\PrimeNumbers.genruntimeconfig.cache
+C:\Users\Minh Tram\RiderProjects\Assignment2\PrimeNumbers\obj\Debug\net9.0\ref\PrimeNumbers.dll
